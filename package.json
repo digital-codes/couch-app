@@ -10,24 +10,24 @@
     "assets": "pwa-assets-generator --preset minimal-2023 src/assets/img/pwa/dummyLogo.png "
   },
   "dependencies": {
-    "@capacitor/core": "^8.0.0",
-    "@capacitor/network": "^8.0.0",
+    "@capacitor/core": "^9.0.0",
+    "@capacitor/network": "^9.0.2",
     "@types/pouchdb": "^6.4.2",
     "@types/pouchdb-browser": "^6.1.5",
-    "axios": "^1.20.0",
+    "axios": "^1.22.0",
     "pouchdb": "^9.0.0",
     "pouchdb-browser": "^9.0.0",
-    "vue": "^3.5.44",
-    "vue-router": "^4.6.4"
+    "vue": "^3.5.47",
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
-    "@capacitor/cli": "^8.0.2",
-    "@vite-pwa/assets-generator": "^1.0.4",
+    "@capacitor/cli": "^9.0.0",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "@vitejs/plugin-vue": "^6.0.3",
     "typescript": "^5.9.3",
-    "vite": "^8.3.5",
+    "vite": "^8.4.1",
     "vite-plugin-node-polyfills": "^0.28.0",
-    "vite-plugin-pwa": "^1.3.0",
-    "vue-tsc": "^3.2.3"
+    "vite-plugin-pwa": "^2.0.0",
+    "vue-tsc": "^3.3.14"
   }
 }
